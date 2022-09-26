@@ -10,3 +10,7 @@ Actions result in new container images for all branches: -
 - For every non-production tag/release on the `staging` branch
 - For every production tag/release on the `production` branch
 
+Summarised in the diagram below: -
+
+![fragalysus-branch-topology 001](https://user-images.githubusercontent.com/29806285/192340003-332deffb-e521-4b7c-9e01-74df4647eeb5.png)
+
