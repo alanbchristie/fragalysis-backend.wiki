@@ -81,6 +81,8 @@ But, in summary...
    created from the staging branch, we are able to work on features
    that are scheduled for different production releases simultaneously
 
+> A little bit of extra work for increased reliability and traceability
+
 ---
 
 [gitflow]: https://nvie.com/posts/a-successful-git-branching-model/
