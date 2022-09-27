@@ -42,6 +42,18 @@ backend `staging` branch: -
   branch, this time with the corresponding production tag, e.g. `1.0.0`.
   Again, no stack will be built
 
+When the build is complete...
+
+- Edit the stack repository's `.github/workflows/build-main.yaml` workflow file
+  and replace the existing tag variable's value with the tag just created.
+  There's a variable for the backend tag (`BE_IMAGE_TAG`) and a variable
+  for the frontend tag (`FE_BRANCH`)
+- Commit the workflow file 
+- Create a new **Release** in the stack repository, i.e. `1.0.0`
+
+The corresponding GitHub Action will ensure the new production build
+will be automatically deployed to the cluster.
+
 ## Why?
 All this sounds complicated. Why do we need to go to so much trouble?
 
