@@ -16,9 +16,9 @@ Summarised in the diagram below: -
 ![fragalysus-branch-topology 001](https://user-images.githubusercontent.com/29806285/192547405-b2ababcc-fcfd-4631-a816-f0320209fb1a.png)
 
 # Automated stack builds
-For every change to either the `staging` or `production` branch on the backend, a GitHub workflow Action
-triggers a build of the stack image (in its repository) using the image just built in the
-backend.
+For every change to either the `staging` or `production` branch on the backend (or frontend),
+a GitHub workflow Action triggers a build of the stack image (in its repository) using the
+image just built in the backend.
 
 Stack images built this way are launched by a user running a suitable AWX Ansible Job Template.
 
