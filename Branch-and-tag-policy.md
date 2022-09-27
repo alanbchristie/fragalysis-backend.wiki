@@ -26,3 +26,17 @@ As illustrated in the diagram below: -
 
 ![fragalysus-branch-topology 004](https://user-images.githubusercontent.com/29806285/192547344-735a4adc-a2e1-4217-8f7d-4ce4b8cc2d9a.png)
 
+# Control variables
+For all this to work the backend repository needs access to a number of control
+variables defined either as a GitHub Repository (or Organisational) **Secret** or
+as part of a GitHub **Environment**.
+
+> Refer to the `build staging` workflow for details of the expected variables and their
+  expected origin (**Secret** or **Environment**).
+
+To trigger a downstream build of the stack for example you will need to define the following
+**Secrets**: -
+
+- `TRIGGER_DOWNSTREAM` (set to "yes")
+- `STACK_USER` (A GitHub user account that build the stack)
+- `STACK_USER_TOKEN` (A suitable "personal access token" for thew stack user account)
