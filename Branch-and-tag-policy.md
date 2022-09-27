@@ -1,4 +1,5 @@
-There are two permanent (protected) branches. A **staging** branch and a **production** branch.
+# Branch and tag policy
+There are two permanent (protected) branches in the backend repository. A **staging** branch and a **production** branch.
 You will also find one or more **integration** branches, used to *integrate* the features for an active major/minor release.
 If code for 1.0 and 1.1 is being actively developed you can expect to find a `1.0` and `1.1` **integration** branches.
 Developers implement features (or fix bugs) on **feature** branches.
@@ -12,5 +13,16 @@ Actions result in new container images for all branches: -
 
 Summarised in the diagram below: -
 
-![fragalysus-branch-topology 001](https://user-images.githubusercontent.com/29806285/192340003-332deffb-e521-4b7c-9e01-74df4647eeb5.png)
+![fragalysus-branch-topology 001](https://user-images.githubusercontent.com/29806285/192547405-b2ababcc-fcfd-4631-a816-f0320209fb1a.png)
+
+# Automated stack builds
+For every change to either the `staging` or `production` branch on the backend, a GitHub workflow Action
+triggers a build of the stack image (in its repository) using the image just built in the
+backend.
+
+Stack images built this way are launched by a user running a suitable AWX Ansible Job Template.
+
+As illustrated in the diagram below: -
+
+![fragalysus-branch-topology 004](https://user-images.githubusercontent.com/29806285/192547344-735a4adc-a2e1-4217-8f7d-4ce4b8cc2d9a.png)
 
