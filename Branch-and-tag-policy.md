@@ -1,4 +1,4 @@
-# Branch and tag policy
+# Naming policy
 There are two permanent (protected) branches in the backend repository. A **staging** branch and a **production** branch.
 You will also find one or more **integration** branches, used to *integrate* the features for an active major/minor release.
 If code for 1.0 and 1.1 is being actively developed you can expect to find a `1.0` and `1.1` **integration** branches.
