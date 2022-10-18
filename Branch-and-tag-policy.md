@@ -15,6 +15,7 @@ GitHub Actions result in new container images for: -
 
 Summarised in the diagram below: -
 
+![fragalysus-branch-topology 001](https://user-images.githubusercontent.com/29806285/196404011-9cd5eb2f-6a9a-44c9-9d3f-127cffdbb117.png)
 
 # Automated stack builds
 For every change to either the `staging` or `production` branch on the backend (or frontend),
@@ -25,7 +26,7 @@ Stack images built this way are launched by a user running a suitable AWX Ansibl
 
 As illustrated in the diagram below: -
 
-![fragalysus-branch-topology 004](https://user-images.githubusercontent.com/29806285/192547344-735a4adc-a2e1-4217-8f7d-4ce4b8cc2d9a.png)
+![fragalysus-branch-topology 004](https://user-images.githubusercontent.com/29806285/196404104-b9be79cc-298f-41d3-b38c-71f6996b08a7.png)
 
 # Control variables
 For all this to work the backend repository needs access to a number of control
