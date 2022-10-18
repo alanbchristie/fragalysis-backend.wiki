@@ -3,16 +3,16 @@ A prototype system has been prepared in forks for the Backend, Frontend and Stac
 > **NOTE:** We will need the help of someone with ownership of the XChem repos to accomplish the steps. Creating branches, secrets and protection will be limited to someone with privilege
 
 ## xchem/fragalysis-backend
-1. Rename `master` branch to `production`
-2. Issue a PR from `alanbchristie/fragalysis-backend/production` to the new `production`
-3. Create a `staging` branch from `production`
-4. Issue a PR from `alanbchristie/fragalysis-backend/staging` to the new `staging`
+1. Rename `master` branch to `production` **[TODO]**
+2. Issue a PR from `alanbchristie/fragalysis-backend/production` to the new `production` **[TODO]**
+3. Create a `staging` branch from `production` **[TODO]**
+4. Issue a PR from `alanbchristie/fragalysis-backend/staging` to the new `staging` **[TODO]**
 
 ## xchem/fragalysis-frontend
-1. Rename `master` branch to `production`
-2. Issue a PR from `alanbchristie/fragalysis-frontend/production` to the new `production`
-3. Create a `staging` branch from `production`
-4. Issue a PR from `alanbchristie/fragalysis-frontend/staging` to the new `staging`
+1. Rename `master` branch to `production` **[TODO]**
+2. Issue a PR from `alanbchristie/fragalysis-frontend/production` to the new `production` **[TODO]**
+3. Create a `staging` branch from `production` **[TODO]**
+4. Issue a PR from `alanbchristie/fragalysis-frontend/staging` to the new `staging` **[TODO]**
 
 ## xchem/fragalysis-stack
 1. It's not clear the **stack** repo branches need to change. There is one `master` branch but the stack repo contains nothing of significance other than the Dockerfile that is used to compile the image from a suitable backend tag and frontend branch. All we need here is pull the changes from `alanbchristie/fragalysis-stack` **[TODO]**
@@ -27,4 +27,4 @@ We should test the end-to-end deployment process: -
 2. Ensure automated deployment to production works (using a tagged backend and frontend) **[TODO]**
 
 # Clean-up
-1. Someone really needs to clean up the branches in the repos, there are a lot!
+1. Someone really needs to clean up the branches in the repos, there are a lot! **[TODO]**
