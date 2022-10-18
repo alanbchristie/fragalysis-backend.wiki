@@ -1,5 +1,7 @@
 A prototype system has been prepared in forks for the Backend, Frontend and Stack repositories. Once approved the following steps wil be required to allow the policy to be followed in the original XChem repositories, which will be disruptive until complete (i.e. once started, don't stop): -
 
+The following steps should probably take 1 to 2 hours.
+
 > **NOTE:** We will need the help of someone with ownership of the XChem repos to accomplish the steps. Creating branches, secrets and protection will be limited to someone with privilege
 
 ## xchem/fragalysis-backend
