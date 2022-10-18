@@ -6,7 +6,7 @@ These might be used for **milestones** and the naming is to be declared but it c
 
 Developers implement features (or fix bugs) on **feature** branches.
 
-GitHub Actions result in new container images for all non-feature branches: -
+GitHub Actions result in new container images for: -
 
 - For every commit to a **feature**/**integration** branch (tagged using the branch name slug, i.e. `yellow`)
 - For every commit to the `staging` branch (tagged using `latest`)
@@ -15,7 +15,6 @@ GitHub Actions result in new container images for all non-feature branches: -
 
 Summarised in the diagram below: -
 
-![fragalysus-branch-topology 001](https://user-images.githubusercontent.com/29806285/192547405-b2ababcc-fcfd-4631-a816-f0320209fb1a.png)
 
 # Automated stack builds
 For every change to either the `staging` or `production` branch on the backend (or frontend),
