@@ -1,12 +1,14 @@
 # Branches, tags and builds
-There are two permanent (protected) branches in the backend repository. A **staging** branch and a **production** branch.
+There are two PERMANENT (protected) branches in the backend repository. A **staging** branch and a **production** branch.
+
 You will also find one or more **integration** branches, used to *integrate* the features for an active major/minor release.
-If code for 1.0 and 1.1 is being actively developed you can expect to find a `1.0` and `1.1` **integration** branches.
+These might be used for **milestones** and the naming is to be declared but it could be the milestone `ms-2022-08-18` or a more _friendly_ name like the designated colour that's referred to during meetings (`yellow`, `purple`). So, if code for ms-2022-08-18 (`yellow`) is being actively developed you can expect to find a `yellow` **integration** branch.
+
 Developers implement features (or fix bugs) on **feature** branches.
 
-Actions result in new container images for all branches: -
+GitHub Actions result in new container images for all non-feature branches: -
 
-- For every commit to a **feature**/**integration** branch (tagged using the branch name slug, i.e. `1-0`)
+- For every commit to a **feature**/**integration** branch (tagged using the branch name slug, i.e. `yellow`)
 - For every commit to the `staging` branch (tagged using `latest`)
 - For every non-production tag/release on the `staging` branch
 - For every production tag/release on the `production` branch
