@@ -29,4 +29,8 @@ We should test the end-to-end deployment process: -
 2. Ensure automated deployment to production works (using a tagged backend and frontend) **[TODO]**
 
 # Clean-up
-1. Someone really needs to clean up the branches in the repos, there are a lot! **[TODO]**
+Someone really needs to clean up the branches in the repos, there are a lot! **[TODO]**
+
+- BE has **95** (!) branches
+- FE has **18** branches
+- Stack has **13** branches
