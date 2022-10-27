@@ -7,19 +7,18 @@ The following steps should probably take 1 to 2 hours.
 ## xchem/fragalysis-backend
 1. Create a new `production` branch from `master` [Done]
 2. Issue a PR from `alanbchristie/fragalysis-backend/<something>` to the new `production` [Done]
-3. Create a `staging` branch from `production` **[TODO]**
-4. Issue a PR from `alanbchristie/fragalysis-backend/staging` to the new `staging` **[TODO]**
-5. Set new production branch to `protected` **[TODO]**
-6. Set new `staging` branch to `default` and `protected` **[TODO]**
-7. Delete the old `master` **[TODO]**
+3. Create a `staging` branch from `production` [Done]
+4. Set new production branch to `protected` **[TODO]**
+5. Set new `staging` branch to `default` and `protected` **[TODO]**
+6. Delete the old `master` **[TODO]**
 
 ## xchem/fragalysis-frontend
 1. Create a new `production` branch from [Done]
 2. Issue a PR from `alanbchristie/fragalysis-frontend/production` to the new `production` [Done]
-3. Create a `staging` branch from `production` **[TODO]**
-4. Set new production branch to `protected`
-5. Set new `staging` branch to `default` and `protected`
-6. Delete the old `master`
+3. Create a `staging` branch from `production` [Done]
+4. Set new production branch to `protected` **[TODO]**
+5. Set new `staging` branch to `default` and `protected` **[TODO]**
+6. Delete the old `master` **[TODO]**
 
 ## xchem/fragalysis-stack
 It's not clear the **stack** repo branches need to change. There is one `master` branch but the stack repo contains nothing of significance other than the Dockerfile that is used to compile the image from a suitable backend tag and frontend branch. All we need here is...
