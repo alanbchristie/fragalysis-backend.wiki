@@ -10,6 +10,8 @@ The following steps should probably take 1 to 2 hours.
 3. Create a `staging` branch from `production` **[TODO]**
 4. Issue a PR from `alanbchristie/fragalysis-backend/staging` to the new `staging` **[TODO]**
 5. Delete the old `master`
+6. Set new production branch to `protected`
+7. Set new `staging` branch to `default` and `protected`
 
 ## xchem/fragalysis-frontend
 1. Create a new `production` branch from **[TODO]**
