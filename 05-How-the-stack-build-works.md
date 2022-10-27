@@ -25,3 +25,11 @@ sends the following two important variable values to the stack build: -
 - FE_BRANCH: production
 
 # Backend
+The backend repository build is slower than the frontend because the backend is responsible
+for building the stack base container image. A number of image tags are used, depending on which branch
+is being built. Once the build is complete, like the frontend, the staging-stack repository build is
+triggered.
+
+## Changes to staging branch
+## Changes to production branch
+
