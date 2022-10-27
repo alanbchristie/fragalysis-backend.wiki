@@ -17,5 +17,11 @@ most recent (tagged) build - i.e. the code in the most recent tag, captured in t
 - FE_BRANCH: staging
 
 ## Changes to the production branch
+Changes on its **production** branch are handled by its `build-production.yaml` workflow.
+Like the **staging** branch above it triggers a build in the stack repository,
+sends the following two important variable values to the stack build: -
+
+- BE_IMAGE_TAG: stable
+- FE_BRANCH: production
 
 # Backend
