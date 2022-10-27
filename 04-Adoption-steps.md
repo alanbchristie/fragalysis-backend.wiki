@@ -5,7 +5,7 @@ The following steps should probably take 1 to 2 hours.
 > **NOTE:** We will need the help of someone with ownership of the XChem repos to accomplish the steps. Creating branches, secrets and protection will be limited to someone with privilege
 
 ## xchem/fragalysis-backend
-1. Rename `master` branch to `production` **[TODO]**
+1. Create a new `production` branch from `master` **[TODO]**
 2. Issue a PR from `alanbchristie/fragalysis-backend/<something>` to the new `production` **[TODO]**
 3. Create a `staging` branch from `production` **[TODO]**
 4. Issue a PR from `alanbchristie/fragalysis-backend/staging` to the new `staging` **[TODO]**
