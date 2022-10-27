@@ -1,8 +1,21 @@
+The `fragalayis-stack` repository is triggered by certain builds in the upstream repositories
+`Fragalysis-frontend` and `Fragalysis-backend`. The build triggers are described below.
+
 # Frontend
 ## Changes to staging branch
 All changes on its **staging** branch are handled by its `build-staging.yaml` workflow.
 Pushes to the branch, excluding tags, result in a build that eventually ends in
 running the `Trigger stack` step. This results in triggering the **fragalysis-stack**
 `build main` workflow (in the fragalysis-stack repository).
+
+By default the frontend sends the following two important variable values to the stack build.
+It triggers a stack build from the frontend code in this branch and the backend code from the
+most recent (tagged) build - i.e. the code in the most recent tag, captured in the
+`stable` image.
+
+- BE_IMAGE_TAG: stable
+- FE_BRANCH: staging
+
+## Changes to the production branch
 
 # Backend
